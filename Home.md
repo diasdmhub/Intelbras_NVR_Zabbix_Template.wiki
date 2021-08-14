@@ -10,22 +10,36 @@
 
 [[https://github.com/diasdmhub/Intelbras_NVD3116P_Template/blob/main/images/template_import.png|alt="Import Option right side"]]
 
-### 4. At `Import file`, select the downloaded _.yaml_ file for _**Intelbras NVD3116P**_ template.
+### 4. At `Import file`, select the downloaded _.yaml_ file for _**Intelbras NVD3116P**_ template and click `Import`.
 
 [[https://github.com/diasdmhub/Intelbras_NVD3116P_Template/blob/main/images/select_import_file.png|alt="Import file selected"]]
 
-### 5. Click `Import.
-
-### The imported template should now be available from the template listing.
+> The imported template should now be available from the template listing. You may filter it by at the **_Name_** field.
 
 [[https://github.com/diasdmhub/Intelbras_NVD3116P_Template/blob/main/images/template_list.png|alt="Template filtered"]]
 
-### 6. Go to `Configuration` >> `Hosts`.
+### 5. Go to `Configuration` >> `Hosts`.
 
-### 7. Select your previewsly created _Intelbras NVR_ host.
+[[https://github.com/diasdmhub/Intelbras_NVD3116P_Template/blob/main/images/conf_hosts.png|alt="Configuration > Hosts"]]
 
-### 8. Go `Templates` tab and click `Select`.
+### 6. Select your previewsly created _Intelbras NVR_ host.
 
-### 9. Select your imported _**Intelbras NVD3116P**_ template from the list. You may filter the list by selecting `Templates/Network Devices` host group.
+[[https://github.com/diasdmhub/Intelbras_NVD3116P_Template/blob/main/images/hosts_select_nvr.png|alt="Host Selection"]]
 
-### 10. The template should show up as a _Linked template_. Then, click `Update`.
+### 7. Open the host's `Templates` tab and click `Select`.
+
+[[https://github.com/diasdmhub/Intelbras_NVD3116P_Template/blob/main/images/hosts_link_template.png|alt="Template tab"]]
+
+### 8. Select your imported _**Intelbras NVD3116P**_ template from the list. You may filter the list by selecting `Templates/Network Devices` host group.
+
+[[https://github.com/diasdmhub/Intelbras_NVD3116P_Template/blob/main/images/hosts_select_template.png|alt="Template tab"]]
+
+### 9. The template should show up as a _Linked template_. Then, click `Update`.
+
+[[https://github.com/diasdmhub/Intelbras_NVD3116P_Template/blob/main/images/hosts_linked_template.png|alt="Template tab"]]
+
+> Now, wait a few minutes until Zabbix starts collecting data from **_Intelbras NVD 3116 P_** NVR.
+> You should see new items, triggers and other data available for monitoring.
+> You can also create custom Dashboards for your devices if needed.
+
+
