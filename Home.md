@@ -10,7 +10,7 @@
 
 [[https://github.com/diasdmhub/Intelbras_NVD3116P_Template/blob/main/images/template_import.png|alt="Import Option right side"]]
 
-### 4. At `Import file`, select the downloaded _.yaml_ file for _**Intelbras NVD3116P**_ template and click `Import`.
+### 4. At `Import file`, select the downloaded _.yaml_ file and click `Import`.
 
 [[https://github.com/diasdmhub/Intelbras_NVD3116P_Template/blob/main/images/select_import_file.png|alt="Import file selected"]]
 
@@ -32,14 +32,14 @@
 
 ### 8. Select your imported _**Intelbras NVD3116P**_ template from the list. You may filter the list by selecting `Templates/Network Devices` host group.
 
-[[https://github.com/diasdmhub/Intelbras_NVD3116P_Template/blob/main/images/hosts_select_template.png|alt="Template tab"]]
+[[https://github.com/diasdmhub/Intelbras_NVD3116P_Template/blob/main/images/hosts_select_template.png|alt="Select Template"]]
 
 ### 9. The template should show up as a _Linked template_. Then, click `Update`.
 
-[[https://github.com/diasdmhub/Intelbras_NVD3116P_Template/blob/main/images/hosts_linked_template.png|alt="Template tab"]]
+[[https://github.com/diasdmhub/Intelbras_NVD3116P_Template/blob/main/images/hosts_linked_template.png|alt="Linked template"]]
 
 > Now, wait a few minutes until Zabbix starts collecting data from **_Intelbras NVD 3116 P_** NVR.
 > You should see new items, triggers and other data available for monitoring.
 > You can also create custom Dashboards for your devices if needed.
 
-
+[[https://github.com/diasdmhub/Intelbras_NVD3116P_Template/blob/main/images/custom_dashboard.png|alt="Custom Dashboard"]]
