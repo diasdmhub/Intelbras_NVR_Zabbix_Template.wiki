@@ -1,4 +1,4 @@
-# How to import Intelbras NVD 3116 P Zabbix template
+# How to import Intelbras Zabbix template
 
 ### 1. Abra a interface Web de Zabbix utilizando o nome de usário e senha.
 _Open your Zabbix WebUI using your username and password._
